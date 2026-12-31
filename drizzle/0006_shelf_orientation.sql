@@ -1,0 +1,1 @@
+ALTER TABLE "shelves" ADD COLUMN "orientation" text DEFAULT 'upright' NOT NULL;
